@@ -1,0 +1,8 @@
+{
+  "name": "Lâm Phương Door",
+  "description": "Theme giới thiệu sản phẩm cửa thép vân gỗ cao cấp Lâm Phương.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
